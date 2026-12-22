@@ -1,0 +1,34 @@
+{
+  "title": "Skill Radar",
+  "_comment": "Self-rated values, 0-100. Edit them and the workflow redraws the radar.",
+  "axes": [
+    {
+      "label": "JavaScript",
+      "value": 85
+    },
+    {
+      "label": "TypeScript",
+      "value": 78
+    },
+    {
+      "label": "Python",
+      "value": 80
+    },
+    {
+      "label": "HTML / CSS",
+      "value": 82
+    },
+    {
+      "label": "Node / API",
+      "value": 74
+    },
+    {
+      "label": "Databases",
+      "value": 66
+    },
+    {
+      "label": "Open Source",
+      "value": 86
+    }
+  ]
+}
