@@ -4,31 +4,31 @@
   "axes": [
     {
       "label": "JavaScript",
-      "value": 85
+      "value": 75
     },
     {
       "label": "TypeScript",
-      "value": 78
+      "value": 70
     },
     {
       "label": "Python",
-      "value": 80
+      "value": 75
     },
     {
       "label": "HTML / CSS",
-      "value": 82
+      "value": 80
     },
     {
       "label": "Node / API",
-      "value": 74
+      "value": 65
     },
     {
       "label": "Databases",
-      "value": 66
+      "value": 60
     },
     {
       "label": "Open Source",
-      "value": 86
+      "value": 80
     }
   ]
 }
